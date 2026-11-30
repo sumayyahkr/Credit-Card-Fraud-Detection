@@ -84,6 +84,8 @@ Upload a CSV file containing the required model features: Time, V1–V28 and Amo
 - `fraud_model.pkl` – Saved Random Forest model
 - `confusion_matrix.png` – Confusion matrix visualization
 - `precision_recall_curve.png` – Precision-Recall curve
+-  `requirements.txt` – Required Python libraries.
+- `Credit_Card_Fraud_Detection_Report.pdf` – Final internship project report.
 
 ## 9. Conclusion
 This project demonstrates how machine learning can help identify fraudulent credit card transactions. The Random Forest model achieved a test PR-AUC of 0.8431 and a fraud-class F1-score of 0.87. The Streamlit dashboard provides an interactive interface for uploading transaction data and viewing predictions.
