@@ -60,7 +60,9 @@ Install the required libraries:
 ```bash
 pip install -r requirements.txt
 ```
+**Dataset Setup**
 
+Download the Credit Card Fraud Detection dataset and place the file `creditcard.csv` in the project folder. The dataset is not included in this repository. Ensure the CSV contains the required columns: `Time`, `V1`–`V28`, and `Amount`.
 Run the machine learning script:
 
 ```bash
