@@ -58,7 +58,7 @@ The model correctly identified 81 of the 98 fraudulent transactions in the test 
 Install the required libraries:
 
 ```bash
-pip install pandas numpy scikit-learn matplotlib streamlit joblib
+pip install -r requirements.txt
 ```
 
 Run the machine learning script:
