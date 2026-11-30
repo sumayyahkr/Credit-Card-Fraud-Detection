@@ -35,6 +35,7 @@ Test dataset: 56,962 transactions, including 98 fraudulent transactions.
 | PR-AUC | 0.8431 |
 
 ### Confusion Matrix
+**Note:** The evaluation metrics and confusion matrix above are calculated on the held-out test dataset. The Streamlit dashboard can also display predictions for an uploaded CSV file. Dashboard results depend on the uploaded data and should not be interpreted as independent test-set performance.
 
 | | Predicted Legitimate | Predicted Fraud |
 |---|---:|---:|
